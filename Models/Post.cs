@@ -7,10 +7,10 @@ namespace GamePub.Models
     public class Post
     {
         public int Id { get; set; }
-        public Guid? UserId { get; set; }
+        public Guid UserId { get; set; }
         public Guid? GameId { get; set; }
 
-        public string Title { get; set; } = string.Empty;
+        public string? Title { get; set; }
         public string? Text { get; set; }
 
         public DateTimeOffset? LastEdited { get; set; }

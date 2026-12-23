@@ -11,7 +11,7 @@ namespace GamePub.Models
     public class AppUser
     {
         public Guid Id { get; set; }
-        public Guid ServerId { get; set; }
+        public Guid? ServerId { get; set; }
         public required string Handle { get; set; }
         public required string Username { get; set; }
         public string? Email { get; set; }
@@ -23,6 +23,6 @@ namespace GamePub.Models
         public string OutboxUri { get; set; } = string.Empty;
         public string PubKey { get; set; } = string.Empty;
         public string? PrivKey { get; set; }
-        public string HashedPassword { get; set; } = string.Empty;
+        public string? HashedPassword { get; set; }
     }
 }

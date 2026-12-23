@@ -15,5 +15,8 @@ namespace GamePub.Models
 
         public bool IsLocal { get; set; }
         public string Uri { get; set; } = string.Empty;
+
+        public ICollection<Tag> Tags { get; set; } = new List<Tag>();
+        public ICollection<Genre> Genres { get; set; } = new List<Genre>();
     }
 }
